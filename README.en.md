@@ -36,3 +36,7 @@ The Mac indicators show requests received since launch. They persist across conn
 While troubleshooting MuseKnock, an encrypted read failed to trigger a prompt with Python and Swift command-line probes. The GUI prototype triggered a prompt. After approval and a disconnect, a later Muse Gadget pairing attempt succeeded. The execution environment, UUIDs and connection state changed, so the cause remains uncertain. PairCheck cannot force pairing, verify persistent bonding or guarantee another app will connect.
 
 Nearby devices can discover and connect to this test peripheral. Use your own devices and reject unexpected requests. The OS may retain pairing records. PairCheck returns only a fixed value, writes no log files and makes no internet requests. No Muse account or Worker is required.
+
+## License
+
+[MIT License](LICENSE)
